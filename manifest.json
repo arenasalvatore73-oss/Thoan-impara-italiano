@@ -1,0 +1,21 @@
+{
+  "name": "Impara Con Me - Italiano B1",
+  "short_name": "Impara IT",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#009246",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/330/330672.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/330/330672.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

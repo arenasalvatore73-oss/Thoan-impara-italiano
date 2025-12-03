@@ -1,0 +1,7 @@
+{
+  "name": "Impara Con Me - Tiếng Ý B1",
+  "description": "An AI-powered Italian B1 learning assistant specifically designed for Vietnamese speakers preparing for citizenship.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
